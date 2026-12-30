@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>طلای سرخ | تست ویترین با میزبان تصاویر جداگانه</title>
+<style>
+:root{--bg:#100e0d;--panel:#1a1714;--line:#463923;--gold:#d5b36a;--gold2:#f0d99c;--cream:#f5f0e7;--muted:#b7aa96}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--cream);font-family:Tahoma,Arial,sans-serif}
+header{height:68px;padding:0 max(calc((100vw - 1200px)/2),18px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:#0d0b0a}
+.brand{font-size:22px;font-weight:800;color:var(--gold2)}.tag{font-size:12px;color:var(--muted)}
+main{max-width:1200px;margin:auto;padding:20px 18px 50px}
+.notice{padding:10px 13px;border:1px solid var(--line);border-radius:10px;color:var(--muted);font-size:12px;line-height:1.9;margin-bottom:16px}
+.hero{min-height:320px;position:relative;display:flex;align-items:center;overflow:hidden;border:1px solid var(--line);border-radius:16px;background:linear-gradient(90deg,rgba(16,12,10,.12),rgba(16,12,10,.48) 42%,rgba(16,12,10,.94)),url('./hero.webp') center/cover}
+.hero-copy{width:min(560px,60%);padding:36px}.eyebrow{color:var(--gold2);font-weight:bold;font-size:13px}.hero h1{font-size:clamp(27px,4vw,44px);line-height:1.6;color:var(--gold2);margin:8px 0}.hero p{line-height:2;color:#eee;font-size:14px}
+h2{font-size:19px;color:var(--gold2);margin:25px 0 13px}
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.cat{display:flex;align-items:center;gap:12px;padding:11px;background:var(--panel);border:1px solid var(--line);border-radius:12px;color:var(--cream);font-size:14px}
+.cat img{width:74px;height:66px;object-fit:contain;background:#0d0b0a;border-radius:8px}
+.products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.product{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:11px;min-width:0}
+.product img{width:100%;height:185px;object-fit:contain;background:#100e0d;border-radius:9px}.product h3{font-size:14px;color:var(--gold2);margin:10px 0 5px}.product p{font-size:12px;color:var(--muted);line-height:1.8;margin:0}
+.metrics{margin-top:14px;padding:12px;background:#17130f;border:1px solid var(--line);border-radius:10px;color:var(--gold2);font-size:12px;direction:ltr;text-align:left}
+footer{text-align:center;color:#8f8475;font-size:11px;padding:22px}
+@media(max-width:650px){header{height:58px}.hero{min-height:260px}.hero-copy{width:80%;padding:22px}.cats{grid-template-columns:1fr}.cat img{width:62px;height:55px}.products{grid-template-columns:repeat(2,minmax(0,1fr))}.product img{height:145px}}
+</style></head>
+<body>
+<header><div class="brand">طلای سرخ</div><div class="tag">ویترین آزمایشی — میزبان تصاویر جداگانه</div></header>
+<main>
+<div class="notice">این صفحه یک نمونه مستقل از چیدمان ویترین است. تصاویر از فایل‌های WebP روی میزبان جداگانه دریافت می‌شوند؛ هیچ اتصال یا تغییری در سایت اصلی و سفارش‌ها ندارد.</div>
+<section class="hero"><div class="hero-copy"><div class="eyebrow">کیفیت و اصالت، در کنار شما</div><h1>محصولات و هدیه‌های طلای سرخ</h1><p>نمونه آزمایشی ویترین با ساختار نزدیک به فروشگاه اصلی، برای سنجش سرعت نمایش تصاویر روی اینترنت همراه اول.</p></div></section>
+<h2>دسته‌بندی محصولات</h2>
+<div class="cats">
+<div class="cat"><img src="./essential.webp" alt="کالای اساسی"><span>کالای اساسی</span></div>
+<div class="cat"><img src="./pouch.webp" alt="محصولات پاکتی"><span>محصولات پاکتی</span></div>
+<div class="cat"><img src="./gift.webp" alt="باکس کادویی"><span>باکس‌های کادویی</span></div>
+</div>
+<h2>محصولات منتخب</h2>
+<div class="products">
+<article class="product"><img src="./gift.webp" alt="بسته هدیه"><h3>بسته هدیه</h3><p>تصویر نمونه محصول</p></article>
+<article class="product"><img src="./essential.webp" alt="محصول ویژه"><h3>محصول ویژه</h3><p>تصویر نمونه محصول</p></article>
+<article class="product"><img src="./pouch.webp" alt="بسته‌بندی"><h3>بسته‌بندی</h3><p>تصویر نمونه محصول</p></article>
+</div>
+<div class="metrics" id="metrics">Measuring image load…</div>
+</main><footer>نسخه آزمایشی مستقل — سایت اصلی بدون تغییر باقی می‌ماند.</footer>
+<script>
+const names=["hero","essential","pouch","gift"];const start=performance.now();let done=0;const times={};
+for(const name of names){const img=new Image();const t=performance.now();img.onload=()=>{times[name]=((performance.now()-t)/1000).toFixed(2)+" s";finish()};img.onerror=()=>{times[name]="failed";finish()};img.src="./"+name+".webp"}
+function finish(){done++;if(done===names.length){const total=((performance.now()-start)/1000).toFixed(2);document.getElementById("metrics").textContent="All image files loaded in "+total+" s | "+names.map(n=>n+": "+times[n]).join(" | ")}}
+</script></body></html>
