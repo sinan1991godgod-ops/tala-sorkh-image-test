@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>نسخه آزمایشی فروشگاه طلای سرخ</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f5f0;color:#28231d;font-family:Tahoma,Arial,sans-serif}
+header{background:#7d1d24;color:#fff;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;gap:12px}
+header strong{font-size:21px}header span{font-size:13px}
+main{max-width:1100px;margin:26px auto;padding:0 16px}
+.notice{background:#fff7e6;border:1px solid #e8d6a8;border-radius:10px;padding:12px 14px;font-size:13px;line-height:1.9;margin-bottom:20px}
+.hero{background:#eee5dc;border-radius:14px;padding:24px;margin-bottom:24px;display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center}
+.hero h1{font-size:25px;line-height:1.7;margin:0 0 8px}.hero p{line-height:2;font-size:14px;margin:0}
+.hero img{width:100%;height:230px;object-fit:contain;background:#fff;border-radius:10px}
+h2{font-size:20px;margin:25px 0 14px}
+.products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:#fff;border:1px solid #e5dfd7;border-radius:12px;padding:12px;min-width:0}
+.card img{width:100%;height:220px;object-fit:contain;background:#fafafa;border-radius:8px}
+.card h3{font-size:16px;margin:12px 0 6px}.card p{font-size:13px;line-height:1.8;color:#625b53;margin:0}
+.status{font-size:12px;color:#666;margin-top:8px;direction:ltr;text-align:left}
+footer{text-align:center;color:#777;font-size:12px;padding:25px}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.products{grid-template-columns:repeat(2,minmax(0,1fr))}.hero img{height:190px}.card img{height:170px}}
+@media(max-width:420px){.products{grid-template-columns:1fr 1fr}.card img{height:145px}}
+</style></head>
+<body>
+<header><strong>طلای سرخ</strong><span>نسخه آزمایشی نمایش تصاویر</span></header>
+<main>
+<div class="notice">این صفحه آزمایشی است و به سایت اصلی متصل نیست. زمان دریافت و نمایش تصاویر از میزبان جداگانه اندازه‌گیری می‌شود.</div>
+<section class="hero"><div><h1>محصولات و هدیه‌های طلای سرخ</h1><p>آزمایش نمایش تصاویر در چیدمان نزدیک به فروشگاه، با اینترنت همراه اول و بدون VPN.</p><div id="overall" class="status">در حال بارگذاری تصاویر…</div></div><img id="hero" alt="تصویر اصلی طلای سرخ"><div id="hero-status" class="status">در انتظار دریافت…</div></section>
+<h2>محصولات منتخب</h2>
+<div class="products">
+<article class="card"><img id="gift" alt="هدیه"><h3>بسته هدیه</h3><p>نمایش تصویر محصول</p><div id="gift-status" class="status">در انتظار دریافت…</div></article>
+<article class="card"><img id="essential" alt="محصول ضروری"><h3>محصول ویژه</h3><p>نمایش تصویر محصول</p><div id="essential-status" class="status">در انتظار دریافت…</div></article>
+<article class="card"><img id="pouch" alt="کیف محصول"><h3>بسته‌بندی</h3><p>نمایش تصویر محصول</p><div id="pouch-status" class="status">در انتظار دریافت…</div></article>
+</div></main><footer>صفحه تست مستقل — هیچ تغییری در سایت اصلی ایجاد نمی‌کند.</footer>
+<script>
+const names=["hero","gift","essential","pouch"];const start=performance.now();let done=0;
+for(const name of names){const t=performance.now();fetch("./"+name+".b64.txt",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.text()}).then(b64=>new Promise((resolve,reject)=>{const img=document.getElementById(name);img.onload=resolve;img.onerror=()=>reject(Error("image decode failed"));img.src="data:image/webp;base64,"+b64.trim()})).then(()=>{document.getElementById(name+"-status").textContent="Loaded in "+((performance.now()-t)/1000).toFixed(2)+" s"}).catch(e=>{document.getElementById(name+"-status").textContent="Error: "+e.message}).finally(()=>{done++;if(done===names.length)document.getElementById("overall").textContent="All image requests completed in "+((performance.now()-start)/1000).toFixed(2)+" s"});}
+</script></body></html>
