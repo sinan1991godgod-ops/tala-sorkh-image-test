@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#171313">
+<title>آزمایش ویترین طلای سرخ - میزبان جداگانه تصاویر</title>
+<style>
+:root{--bg:#171313;--dark:#3B101B;--red:#641C2B;--gold:#C49A45;--gold2:#E2C98F;--cream:#F1E8D8;--coal:#282222;--muted:#c8b99f;--line:rgba(226,201,143,.42)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:Vazirmatn,Tahoma,sans-serif}a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:pointer}.container{width:min(1240px,calc(100% - 32px));margin:auto}
+.top{background:#3B101B;border-bottom:1px solid var(--gold);font-size:12px}.top .container{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:42px;flex-wrap:wrap}.toplinks{display:flex;gap:22px;flex-wrap:wrap}.top a:hover{color:var(--gold2)}
+header{background:linear-gradient(100deg,#171313,#3B101B 50%,#171313);border-bottom:1px solid var(--gold);position:relative;z-index:5}.head{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:88px}.brand{display:flex;gap:10px;align-items:center;color:var(--gold2);font-size:26px;font-weight:800;white-space:nowrap}.brand b{font-size:36px;color:var(--gold)}.brand small{display:block;font-size:10px;color:var(--cream);font-weight:400}.nav{display:flex;gap:22px;font-size:14px}.nav a:hover{color:var(--gold2)}.actions{display:flex;gap:8px;align-items:center}.icon{position:relative;display:grid;place-items:center;width:42px;height:42px;border:1px solid var(--line);border-radius:50%;background:#282222;color:var(--gold2);font-size:19px}.count{position:absolute;top:-5px;left:-5px;min-width:19px;height:19px;border-radius:20px;background:var(--red);border:1px solid var(--gold2);color:#fff;font-size:11px;display:grid;place-items:center}.menu{display:none;background:transparent;border:1px solid var(--gold);border-radius:9px;color:var(--gold2);padding:8px}
+.hero{min-height:390px;display:flex;align-items:center;background:linear-gradient(90deg,rgba(23,19,19,.1),rgba(23,19,19,.25) 45%,rgba(23,19,19,.94)),url('https://raw.githubusercontent.com/sinan1991godgod-ops/tala-sorkh-image-test/main/hero.webp') center/cover;border-bottom:1px solid var(--gold)}.hero-copy{width:min(570px,55%);margin-right:max(calc((100vw - 1240px)/2),24px);padding:50px 0}.eyebrow{color:var(--gold2);font-weight:700}.hero h1{font-size:clamp(32px,4vw,52px);line-height:1.45;color:var(--gold2);margin:8px 0;text-shadow:0 3px 18px #000}.hero p{line-height:2}.gold{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(110deg,var(--gold2),var(--gold));border:1px solid #f1dba9;border-radius:28px;color:#24170e;padding:11px 22px;font-weight:800;box-shadow:0 8px 22px #0005}.gold:hover{filter:brightness(1.08);transform:translateY(-1px)}
+section.content{padding:28px 0}.cats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.cat{height:150px;position:relative;border:1px solid var(--gold);border-radius:15px;overflow:hidden;background:var(--coal)}.cat img{width:100%;height:100%;object-fit:cover;opacity:.8;transition:.3s}.cat:hover img{transform:scale(1.06)}.cat span{position:absolute;bottom:0;right:0;left:0;text-align:center;padding:24px 8px 12px;background:linear-gradient(transparent,#171313);font-weight:800}
+.heading{display:flex;align-items:center;justify-content:center;gap:16px;color:var(--gold2);font-size:25px;margin:4px 0 20px}.heading:before,.heading:after{content:"";height:1px;max-width:150px;flex:1;background:var(--gold)}
+.tools{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter,.search{border:1px solid var(--line);border-radius:24px;background:var(--coal);color:var(--cream);padding:9px 14px}.filter.active,.filter:hover{border-color:var(--gold);color:var(--gold2);background:var(--dark)}.search{min-width:220px}
+.products{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.product{background:var(--coal);border:1px solid var(--gold);border-radius:16px;padding:11px;display:flex;flex-direction:column;min-width:0;box-shadow:0 8px 20px #0006}.product .photo{width:100%;height:150px;border-radius:10px;object-fit:cover;background:linear-gradient(135deg,var(--dark),#171313)}.product h3{font-size:15px;margin:10px 0 5px}.meta{color:var(--muted);font-size:12px}.price{display:flex;justify-content:space-between;gap:8px;align-items:center;margin:12px 0}.price del{font-size:12px;color:var(--muted)}.price strong{color:var(--gold2);font-size:16px}.add{margin-top:auto;border:1px solid var(--gold);border-radius:24px;padding:9px;background:var(--red);color:var(--cream);font-weight:700}.add:hover{background:#7a2638}.empty{grid-column:1/-1;padding:30px;text-align:center;border:1px dashed var(--line);border-radius:14px;color:var(--muted)}
+.promos{display:grid;grid-template-columns:1.2fr 1fr;gap:14px}.promo{min-height:185px;border:1px solid var(--gold);border-radius:16px;overflow:hidden;background:linear-gradient(110deg,#3B101B,#171313);padding:24px}.promo h3{color:var(--gold2);font-size:22px;margin:0}.promo p{line-height:1.9;font-size:13px}.benefits{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--gold);border-radius:15px;background:#282222;padding:15px 6px}.benefit{text-align:center;border-left:1px solid var(--gold);color:var(--gold2);font-weight:700;padding:8px}.benefit:last-child{border:0}.benefit b{display:block;font-size:24px}
+footer{background:#171313;border-top:1px solid var(--gold);padding:28px 0 14px}.foot{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.foot h3{color:var(--gold2)}.foot p,.foot a{font-size:13px;color:var(--muted);line-height:2}.foot a{display:block}.copy{text-align:center;border-top:1px solid var(--line);padding-top:14px;margin-top:20px;color:var(--muted);font-size:11px}
+.overlay{display:none;position:fixed;inset:0;background:#000b;z-index:20}.overlay.open{display:block}.drawer{position:fixed;z-index:21;top:0;bottom:0;left:0;width:min(460px,100%);background:var(--bg);border-right:1px solid var(--gold);transform:translateX(-105%);transition:.25s;padding:20px;overflow:auto}.drawer.open{transform:translateX(0)}.drawer-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:14px}.drawer h2{color:var(--gold2);font-size:20px}.close{background:transparent;color:var(--gold2);border:1px solid var(--line);border-radius:9px;padding:7px 12px}.cart-line{display:grid;grid-template-columns:1fr auto;gap:10px;padding:14px 0;border-bottom:1px solid var(--line)}.cart-bundle-collage{display:grid;grid-template-columns:repeat(2,44px);grid-template-rows:repeat(2,44px);gap:3px;align-self:start}.cart-bundle-collage img{width:44px;height:44px;object-fit:contain;background:#fff;border-radius:5px}.cart-line:has(.cart-bundle-collage){grid-template-columns:auto minmax(0,1fr) auto;align-items:start}@media(max-width:520px){.cart-bundle-collage{grid-template-columns:repeat(2,38px);grid-template-rows:repeat(2,38px)}.cart-bundle-collage img{width:38px;height:38px}}.cart-line strong{display:block}.qty{display:flex;gap:7px;align-items:center;margin-top:8px}.qty button{background:var(--dark);color:var(--cream);border:1px solid var(--gold);border-radius:7px;width:28px;height:28px}.remove{color:#e2a3a3;background:transparent;border:0}.total{display:flex;justify-content:space-between;padding:16px 0;color:var(--gold2);font-weight:800;font-size:18px;border-top:1px solid var(--gold);margin-top:16px}.checkout{display:grid;gap:10px}.checkout input{background:var(--coal);border:1px solid var(--line);border-radius:10px;padding:12px;color:var(--cream);width:100%}.smallnote{font-size:11px;line-height:1.9;color:var(--muted)}.toast{position:fixed;z-index:40;bottom:20px;right:50%;transform:translateX(50%);background:var(--dark);border:1px solid var(--gold);padding:12px 18px;border-radius:24px;display:none}.toast.show{display:block}
+@media(max-width:900px){.nav{display:none;position:absolute;top:88px;right:0;left:0;background:var(--dark);padding:18px;flex-direction:column;border-bottom:1px solid var(--gold)}.nav.open{display:flex}.menu{display:block}.products{grid-template-columns:repeat(3,minmax(0,1fr))}.cats{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:600px){.container{width:calc(100% - 22px)}.top .container{justify-content:center;padding:7px 0}.toplinks{gap:12px;font-size:10px}.head{min-height:72px}.brand{font-size:21px}.brand b{font-size:29px}.nav{top:72px}.hero{min-height:300px;background-position:42% center}.hero-copy{width:78%;margin-right:14px;padding:28px 0}.hero h1{font-size:28px}.hero p{font-size:12px}.gold{font-size:12px;padding:10px 15px}.cats{grid-template-columns:repeat(2,1fr);gap:8px}.cat{height:120px}.heading{font-size:20px}.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.product{padding:7px}.product .photo{height:115px}.product h3{font-size:13px}.price{flex-wrap:wrap}.promos{grid-template-columns:1fr}.benefits{grid-template-columns:repeat(2,1fr)}.benefit:nth-child(2){border-left:0}.benefit:nth-child(-n+2){border-bottom:1px solid var(--gold)}.foot{grid-template-columns:repeat(2,1fr)}}
+
+/* Premium storefront refinement — presentation only; existing commerce scripts remain unchanged. */
+:root{--bg:#151012;--dark:#35101b;--red:#641c2b;--gold:#c49a45;--gold2:#ead39d;--cream:#f7f0e5;--coal:#241d20;--muted:#c8b99f;--line:rgba(226,201,143,.32);--surface:#20191c;--shadow:0 18px 48px rgba(0,0,0,.28)}
+body{background:radial-gradient(ellipse at 50% 0%,#28151b 0,transparent 42%),var(--bg);line-height:1.75}::selection{background:var(--gold);color:#211519}
+header{background:rgba(23,16,19,.95);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:15;box-shadow:0 8px 28px #0003}
+.nav a{padding:9px 0;position:relative}.nav a:after{content:"";position:absolute;bottom:2px;right:0;width:0;height:2px;background:var(--gold);transition:width .22s}.nav a:hover:after{width:100%}
+.icon{border-radius:14px;transition:.2s}.icon:hover{border-color:var(--gold);background:#3a2028;transform:translateY(-2px)}
+.hero{min-height:440px;position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(90deg,rgba(20,12,16,.12),rgba(24,13,17,.48) 42%,rgba(20,12,16,.94) 100%),linear-gradient(0deg,rgba(20,12,16,.28),transparent 42%),url('https://raw.githubusercontent.com/sinan1991godgod-ops/tala-sorkh-image-test/main/hero.webp') center/cover;border-bottom:1px solid var(--gold);box-shadow:inset 0 -35px 55px rgba(0,0,0,.18)}
+.hero:before{content:"";position:absolute;inset:18px;z-index:-1;border:1px solid rgba(234,211,157,.22);border-radius:22px;pointer-events:none}
+.hero-copy{width:min(590px,58%);padding:64px 0}.eyebrow{display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:28px;height:1px;background:var(--gold)}
+.hero h1{font-size:clamp(34px,4.2vw,56px);line-height:1.42;color:#f0d99f;letter-spacing:-1px}.hero p{line-height:2.15;color:#f5eee4;max-width:520px;font-size:15px}
+.gold{background:linear-gradient(110deg,#f0dcae,#c49a45);box-shadow:0 10px 28px #0006;transition:transform .2s,filter .2s,box-shadow .2s}.gold:hover{box-shadow:0 13px 32px #0008}
+section.content{padding:34px 0}.cats{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.cat{height:190px;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);isolation:isolate}.cat:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(18,12,15,.9),rgba(18,12,15,.02) 72%);z-index:0;pointer-events:none}
+.cat img{opacity:.88;transition:transform .55s,opacity .3s}.cat:hover{border-color:var(--gold)}.cat span{background:transparent;font-size:17px;color:#f3dfb2;z-index:1;text-shadow:0 2px 8px #000;padding-bottom:17px}
+.heading{font-size:26px;font-weight:800;letter-spacing:-.4px;margin:8px 0 24px}.filter,.search{background:var(--surface);padding:10px 16px;transition:border-color .2s,background .2s,box-shadow .2s}
+.filter:focus-visible,.search:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(196,154,69,.14)}
+.products{gap:18px}.product{background:linear-gradient(155deg,#2a2023,#20191c);border:1px solid rgba(226,201,143,.22);border-radius:18px;padding:12px;box-shadow:0 10px 26px #0004;transition:transform .22s,border-color .22s,box-shadow .22s}
+.product:hover{transform:translateY(-5px);border-color:rgba(226,201,143,.72);box-shadow:0 18px 34px #0006}.product .photo{height:180px;border-radius:13px}.product h3{font-size:15px;line-height:1.8;color:#f7eddd}.price strong{font-size:17px}
+.add{padding:10px;background:linear-gradient(110deg,#5a1928,#76283a);transition:transform .2s,background .2s,box-shadow .2s}.add:hover{background:linear-gradient(110deg,#76283a,#8b3448);box-shadow:0 7px 18px #0005;transform:translateY(-1px)}
+.promo{border-color:var(--line);border-radius:18px;background:radial-gradient(circle at 100% 0,rgba(196,154,69,.13),transparent 45%),linear-gradient(110deg,#3B101B,#171313);padding:26px;box-shadow:var(--shadow)}
+.benefits{border-color:var(--line);border-radius:18px;background:linear-gradient(110deg,#2b2023,#21191c);padding:18px 8px;box-shadow:var(--shadow)}
+footer{background:linear-gradient(180deg,#1d1519,#120e10);border-top:1px solid var(--line);padding:38px 0 18px}.foot{gap:28px}.foot h3{font-size:15px;margin-top:0}.foot a{transition:color .2s,transform .2s}.foot a:hover{color:var(--gold2);transform:translateX(-3px)}
+.checkout input{border-radius:12px;padding:13px;transition:border-color .2s,box-shadow .2s}.checkout input:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(196,154,69,.14)}
+@media(max-width:900px){.hero{min-height:390px}.product .photo{height:160px}}
+@media(max-width:600px){.hero{min-height:340px;background-position:42% center}.hero:before{inset:10px;border-radius:14px}.hero-copy{width:84%;margin-right:18px;padding:34px 0}.cats{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.cat{height:145px}.cat:last-child{grid-column:1/-1;height:160px}.product .photo{height:135px}.foot{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.heading{font-size:21px}.tools{align-items:stretch}.search{width:100%;min-width:0}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Follow-up polish: keyboard access, touch targets, responsive commerce UI. */
+:where(a,button,input,[tabindex]):focus-visible{outline:2px solid #f0dcae;outline-offset:3px}
+html{scroll-padding-top:104px}
+section[id],footer[id]{scroll-margin-top:104px}
+button:disabled{opacity:.55;cursor:not-allowed;filter:saturate(.55)}
+.filter,.menu,.close,.qty button,.remove,.add,.gold,.icon{ -webkit-tap-highlight-color:transparent }
+.filter,.menu,.close,.qty button{min-height:42px}
+.product .photo{aspect-ratio:4/3;object-position:center}
+.product{overflow:hidden}
+.product .meta{line-height:1.9}
+.product .price{min-height:34px}
+.product .add{min-height:44px}
+.tools{scroll-margin-top:110px}
+.drawer{box-shadow:0 0 55px #0009}
+.drawer-head{position:sticky;top:-20px;background:var(--bg);z-index:2;padding-top:4px}
+.checkout button{min-height:48px}
+.checkout input{min-height:46px}
+.toast{max-width:calc(100vw - 28px);text-align:center;line-height:1.7}
+@media(max-width:900px){
+  header .head{gap:10px}
+  .actions{gap:6px}
+  .icon{width:42px;height:42px}
+  .nav{box-shadow:0 14px 28px #0006}
+}
+@media(max-width:600px){
+  html{scroll-padding-top:82px}
+  section[id],footer[id]{scroll-margin-top:82px}
+  .product{min-height:100%}
+  .product .price{align-items:flex-start}
+  .product .add{width:100%;font-size:12px;padding:10px 6px}
+  .filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}
+  .filter{white-space:nowrap;padding:9px 8px;font-size:12px}
+  .drawer{padding:16px}
+  .drawer-head{top:-16px}
+  .cart-line{grid-template-columns:minmax(0,1fr) auto}
+  .qty{flex-wrap:wrap}
+  .benefit{font-size:12px}
+  .benefit b{font-size:22px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+}
+
+
+/* Subtle dimensional depth — CSS only; preserve all storefront behavior. */
+:root{--depth-shadow:0 12px 26px rgba(0,0,0,.32),0 3px 7px rgba(0,0,0,.22);--depth-highlight:inset 0 1px 0 rgba(255,244,215,.16)}
+.icon{background:linear-gradient(145deg,#49313a 0%,#24191e 58%,#171215 100%);border-color:rgba(234,211,157,.48);box-shadow:var(--depth-shadow),var(--depth-highlight);text-shadow:0 2px 3px rgba(0,0,0,.65);transform:translateY(0);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.icon:hover{transform:translateY(-3px);box-shadow:0 17px 30px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,244,215,.22);border-color:#ead39d}
+.icon:active,.gold:active,.add:active,.filter:active{transform:translateY(1px);box-shadow:inset 0 3px 7px rgba(0,0,0,.28)}
+.cat{transform:perspective(900px) translateZ(0);box-shadow:0 13px 25px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,244,215,.12);transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease}
+.cat img{filter:saturate(1.04) contrast(1.03)}
+.cat:hover{transform:perspective(900px) translateY(-6px) rotateX(1deg);box-shadow:0 22px 38px rgba(0,0,0,.42),inset 0 1px 0 rgba(255,244,215,.18)}
+.product{position:relative;transform:perspective(1100px) translateZ(0);box-shadow:0 13px 25px rgba(0,0,0,.32),0 3px 7px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,244,215,.11);transition:transform .26s ease,border-color .26s ease,box-shadow .26s ease}
+.product:before,.promo:before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(145deg,rgba(255,246,220,.075),transparent 34%,transparent 72%,rgba(0,0,0,.12))}
+.product:hover{transform:perspective(1100px) translateY(-7px) rotateX(1deg);box-shadow:0 24px 42px rgba(0,0,0,.43),0 6px 12px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,244,215,.16)}
+.product .photo{box-shadow:inset 0 2px 7px rgba(0,0,0,.18),0 4px 10px rgba(0,0,0,.22);border:1px solid rgba(234,211,157,.12)}
+.add{box-shadow:0 5px 12px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,238,218,.16)}
+.add:hover{box-shadow:0 9px 18px rgba(0,0,0,.34),inset 0 1px 0 rgba(255,238,218,.2)}
+.gold{box-shadow:0 9px 20px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.52),inset 0 -2px 0 rgba(115,72,17,.16)}
+.gold:hover{box-shadow:0 14px 26px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.58)}
+.promo{position:relative;box-shadow:0 15px 30px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,244,215,.13)}
+.benefits{box-shadow:0 13px 26px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,244,215,.13)}
+.filter{box-shadow:0 4px 9px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,244,215,.08)}
+@media(hover:none){.cat:hover,.product:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){.icon,.cat,.product{transition:none!important}}
+
+
+/* Mobile viewport hardening: prevent wide descendants from shifting the RTL storefront off-screen. */
+html,body{width:100%;max-width:100%;min-width:0}
+body{overflow-x:hidden}
+main,header,footer,section,.container{max-width:100%}
+img,video,svg{max-width:100%}
+@media(max-width:600px){
+  .container{width:calc(100% - 24px);max-width:100%;margin-inline:auto}
+  .top,header,main,footer{width:100%;max-width:100vw}
+  .head{width:100%;min-width:0}
+  .brand{min-width:0}
+  .actions{min-width:0;flex-shrink:0}
+  .hero{width:100%;max-width:100vw;min-width:0;background-size:cover;background-repeat:no-repeat}
+  .hero-copy{width:calc(100% - 36px);max-width:520px;min-width:0;margin-inline:18px}
+  #categories,.cats,#products,.products,#about,.promos{width:100%;max-width:100%}
+  .cats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cat{width:100%;min-width:0}
+  .cat img{display:block;width:100%;height:100%;object-fit:cover}
+  .products{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .product,.promo{min-width:0;max-width:100%}
+  .product .photo{display:block;width:100%;max-width:100%;object-fit:cover}
+  .tools,.filters{min-width:0;max-width:100%}
+  .search{width:100%;max-width:100%;min-width:0}
+  .promos{grid-template-columns:minmax(0,1fr)}
+  .foot{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+\n/* Keep category artwork clipped inside its own tile and make admin controls unmistakable. */\n.cat{position:relative;overflow:hidden;isolation:isolate;min-width:0}\n.cat>img{display:block;position:absolute;inset:0;width:100%;height:100%;max-width:100%;object-fit:cover}\n.cat>span{z-index:1}\n.product-admin-actions{position:relative;z-index:2;display:flex!important;visibility:visible!important;opacity:1!important}\n.admin-managed-product{outline:1px solid rgba(226,201,143,.22)}\n.storefront-admin-toolbar.visible{display:flex!important;visibility:visible!important}\n
+body.admin-mode .top,body.admin-mode .toplinks,body.admin-mode header,body.admin-mode .hero,body.admin-mode #categories,body.admin-mode #about,body.admin-mode .benefits,body.admin-mode footer{display:none!important}
+.admin-mode-banner{display:none;position:sticky;top:0;z-index:80;padding:14px max(18px,calc((100vw - 1200px)/2));background:linear-gradient(110deg,#29171d,#171313);border-bottom:2px solid var(--gold);color:var(--gold2);align-items:center;justify-content:space-between;gap:14px;box-shadow:0 8px 24px #0008}
+body.admin-mode .admin-mode-banner{display:flex}
+.admin-mode-banner strong{font-size:18px}
+.admin-mode-banner span{display:block;color:var(--cream);font-size:12px;margin-top:3px}
+.admin-mode-banner a{white-space:nowrap}
+body.admin-mode #products{padding-top:26px}
+body.admin-mode #products>.heading{font-size:22px}
+@media(max-width:600px){.admin-mode-banner{padding:12px 14px}.admin-mode-banner strong{font-size:15px}}
+
+.admin-product-dialog{display:none;position:fixed;z-index:60;inset:0;background:#090707dd;padding:16px;overflow:auto;align-items:center;justify-content:center}.admin-product-dialog.open{display:flex}.admin-product-panel{width:min(720px,100%);max-height:92vh;overflow:auto;background:var(--coal);border:1px solid var(--gold);border-radius:18px;padding:18px}.admin-product-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}.admin-product-form label{display:grid;gap:6px;color:var(--gold2);font-size:13px}.admin-product-form input,.admin-product-form select,.admin-product-form textarea{width:100%;min-width:0;background:var(--dark);border:1px solid var(--line);border-radius:9px;padding:10px;color:var(--cream)}.admin-product-form .wide{grid-column:1/-1}.admin-product-actions{display:flex;gap:10px}.product-admin-actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}.admin-add-product-card{justify-content:center;align-items:center;min-height:280px;border-style:dashed}.admin-add-product-card button{width:100%;height:100%;min-height:220px;border:1px dashed var(--gold);border-radius:12px;background:transparent;color:var(--gold2);font:inherit;font-weight:800;cursor:pointer}.product-admin-actions button{border:1px solid var(--gold);border-radius:18px;background:var(--dark);color:var(--gold2);padding:7px 10px;font-size:12px}.storefront-admin-toolbar{display:none;gap:10px;align-items:center;justify-content:space-between;margin:0 0 14px;padding:12px;border:1px solid rgba(226,201,143,.35);border-radius:12px;background:#281b20}.storefront-admin-toolbar.visible{display:flex}@media(max-width:600px){.admin-product-form{grid-template-columns:1fr}.admin-product-form .wide{grid-column:auto}.product-admin-actions button{flex:1}}
+.product-image-lightbox{display:none;position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.92);align-items:center;justify-content:center;padding:24px;cursor:zoom-out}.product-image-lightbox.open{display:flex}.product-image-lightbox>img{display:block;width:auto;height:auto;max-width:min(94vw,1200px);max-height:88vh;object-fit:contain;border:1px solid rgba(226,201,143,.55);border-radius:12px;box-shadow:0 18px 60px #000b;cursor:default}.product-image-close{position:absolute;top:18px;right:18px;width:44px;height:44px;border:1px solid var(--gold);border-radius:50%;background:#281b20;color:var(--gold2);font-size:22px;z-index:1}.product .photo{cursor:zoom-in}.product .photo:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}.product:not(.admin-add-product-card){padding:10px;border-radius:16px}.product:not(.admin-add-product-card) .photo{height:164px}.product:not(.admin-add-product-card) h3{font-size:14px;margin:8px 0 4px}.product:not(.admin-add-product-card) .price{margin:9px 0}@media(max-width:600px){.product:not(.admin-add-product-card){padding:7px}.product:not(.admin-add-product-card) .photo{height:126px}.product-image-lightbox{padding:12px}.product-image-lightbox>img{max-width:96vw;max-height:84vh}.product-image-close{top:10px;right:10px}}</style>
+<style>
+.test-ribbon{background:#20191c;border-bottom:1px solid #c49a45;color:#ead39d;text-align:center;padding:9px 14px;font-size:12px}
+.test-ribbon strong{color:#fff0c8}
+.test-only{font-size:11px;color:#ead39d;border:1px dashed rgba(226,201,143,.55);border-radius:10px;padding:10px 14px;margin:12px auto;text-align:center}
+.demo-products .product{cursor:default}
+.demo-products .add{opacity:.6;cursor:not-allowed}
+.demo-products .photo{object-fit:cover}
+@media(max-width:600px){.test-ribbon{font-size:11px}}
+</style>
+</head><body>
+<div class="test-ribbon"><strong>نسخه آزمایشی مستقل</strong> — فقط برای بررسی سرعت تصاویر؛ به سفارش‌ها و سایت اصلی متصل نیست.</div>
+<div class="top"><div class="container"><div class="toplinks"><a href="#about">درباره ما</a><a href="#contact">تماس با ما</a></div><div class="toplinks"><span>کیفیت، اصالت و اعتماد</span></div></div></div>
+<header><div class="container head">
+<a class="brand" href="#top"><b>❀</b><span>طلای سرخ<small>مرجع محصولات غذایی و ادویه‌جات</small></span></a>
+<nav class="nav"><a href="#top">صفحه اصلی</a><a href="#categories">دسته‌بندی محصولات</a><a href="#products">فروشگاه</a><a href="#about">درباره ما</a></nav>
+<div class="actions"><span class="icon" aria-label="نسخه نمایشی">❖</span></div>
+</div></header>
+<main id="top">
+<section class="hero" data-storefront-hero style="background-image:linear-gradient(90deg,rgba(23,19,19,.1),rgba(23,19,19,.25) 45%,rgba(23,19,19,.94)),url('https://raw.githubusercontent.com/sinan1991godgod-ops/tala-sorkh-image-test/main/hero.webp')">
+<div class="hero-copy"><div class="eyebrow">کیفیت، اصالت و اعتماد</div><h1>طلای سرخ؛<br>انتخابی از کیفیت و اصالت</h1><p>تنوعی از محصولات غذایی، ادویه‌جات و کالاهای اساسی با دقت در انتخاب و کیفیت.</p><a class="gold" href="#products">مشاهده محصولات ←</a></div>
+</section>
+<section class="content container" id="categories"><h2 class="heading">دسته‌بندی محصولات</h2><div class="cats">
+<a class="cat" href="#products"><img src="https://raw.githubusercontent.com/sinan1991godgod-ops/tala-sorkh-image-test/main/essential.webp" alt="کالای اساسی"><span>کالای اساسی</span></a>
+<a class="cat" href="#products"><img src="https://raw.githubusercontent.com/sinan1991godgod-ops/tala-sorkh-image-test/main/pouch.webp" alt="محصولات پاکتی"><span>محصولات پاکتی</span></a>
+<a class="cat" href="#products"><img src="https://raw.githubusercontent.com/sinan1991godgod-ops/tala-sorkh-image-test/main/gift.webp" alt="باکس کادویی"><span>باکس‌های کادویی</span></a>
+</div></section>
+<section class="content container" id="products"><h2 class="heading">محصولات فروشگاه</h2>
+<div class="test-only">این کارت‌ها صرفاً نمونه نمایشی هستند؛ قیمت‌گذاری، سبد خرید و ثبت سفارش در این صفحه فعال نیست.</div>
+<div class="products demo-products">
+<article class="product"><img class="photo" src="https://raw.githubusercontent.com/sinan1991godgod-ops/tala-sorkh-image-test/main/essential.webp" alt="کالای اساسی"><h3>کالای اساسی</h3><div class="meta">تصویر واقعی از مجموعه تصاویر آزمایشی</div><button class="add" type="button" disabled>ثبت سفارش در نسخه آزمایشی غیرفعال است</button></article>
+<article class="product"><img class="photo" src="https://raw.githubusercontent.com/sinan1991godgod-ops/tala-sorkh-image-test/main/pouch.webp" alt="محصولات پاکتی"><h3>محصولات پاکتی</h3><div class="meta">تصویر واقعی از مجموعه تصاویر آزمایشی</div><button class="add" type="button" disabled>ثبت سفارش در نسخه آزمایشی غیرفعال است</button></article>
+<article class="product"><img class="photo" src="https://raw.githubusercontent.com/sinan1991godgod-ops/tala-sorkh-image-test/main/gift.webp" alt="باکس کادویی"><h3>باکس کادویی</h3><div class="meta">تصویر واقعی از مجموعه تصاویر آزمایشی</div><button class="add" type="button" disabled>ثبت سفارش در نسخه آزمایشی غیرفعال است</button></article>
+</div></section>
+<section class="content container" id="about"><div class="promos"><article class="promo"><h3>درباره طلای سرخ</h3><p>مرجع محصولات غذایی، ادویه‌جات و کالاهای اساسی.</p></article><article class="promo"><h3>نسخه آزمایشی</h3><p>چیدمان و سبک بصری برگرفته از ویترین اصلی است؛ تصاویر از میزبان جداگانه دریافت می‌شوند.</p></article></div></section>
+<section class="content container"><div class="benefits"><div class="benefit"><b>♢</b>تنوع محصولات</div><div class="benefit"><b>☏</b>پشتیبانی</div><div class="benefit"><b>⬡</b>خرید مطمئن</div><div class="benefit"><b>▣</b>ارسال سراسری</div></div></section>
+</main><footer id="contact"><div class="container"><div class="foot"><div><div class="brand">❀ طلای سرخ</div><p>مرجع محصولات غذایی و ادویه‌جات</p></div><div><h3>دسترسی سریع</h3><a href="#products">محصولات</a><a href="#categories">دسته‌بندی‌ها</a></div><div><h3>توضیح آزمون</h3><p>هیچ سفارشی در این صفحه ثبت نمی‌شود.</p></div><div><h3>وضعیت</h3><p>میزبان تصاویر مستقل</p></div></div><div class="copy">نسخه آزمایشی مستقل — سایت اصلی بدون تغییر باقی می‌ماند.</div></div></footer>
+</body></html>
