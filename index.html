@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="fa"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تست بارگذاری تصاویر طلای سرخ</title>
+<style>body{font-family:Arial,sans-serif;margin:24px;background:#fafafa;color:#222}main{max-width:900px;margin:auto}section{margin:18px 0;padding:14px;background:white;border:1px solid #ddd;border-radius:10px}img{display:block;max-width:100%;max-height:300px;object-fit:contain;margin-top:10px}small{color:#555}</style>
+<main><h2>تست بارگذاری تصاویر</h2><p>این صفحه فقط برای آزمایش مسیر جداگانه میزبانی تصاویر است.</p>
+<section><b>gift</b><small id="gift-status"> در حال دریافت...</small><img id="gift" alt="gift"></section>
+<section><b>essential</b><small id="essential-status"> در حال دریافت...</small><img id="essential" alt="essential"></section>
+<section><b>pouch</b><small id="pouch-status"> در حال دریافت...</small><img id="pouch" alt="pouch"></section>
+<section><b>hero</b><small id="hero-status"> در حال دریافت...</small><img id="hero" alt="hero"></section>
+</main><script>
+const names=["gift","essential","pouch","hero"];
+for(const name of names){fetch('./'+name+'.b64.txt').then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.text()}).then(t=>{document.getElementById(name).src='data:image/webp;base64,'+t.trim();document.getElementById(name+'-status').textContent=' دریافت شد'}).catch(e=>{document.getElementById(name+'-status').textContent=' خطا: '+e.message})}
+</script></html>
