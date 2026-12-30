@@ -23,7 +23,7 @@ footer{text-align:center;color:#777;font-size:12px;padding:25px}
 <body>
 <header><strong>طلای سرخ</strong><span>نسخه آزمایشی نمایش تصاویر</span></header>
 <main>
-<div class="notice">این صفحه آزمایشی است و به سایت اصلی متصل نیست. زمان دریافت و نمایش تصاویر از میزبان جداگانه اندازه‌گیری می‌شود.</div>
+<div class="notice">این صفحه آزمایشی است و به سایت اصلی متصل نیست. زمان دریافت و نمایش تصاویر به‌صورت فایل WebP مستقیم از میزبان جداگانه دریافت می‌شود.</div>
 <section class="hero"><div><h1>محصولات و هدیه‌های طلای سرخ</h1><p>آزمایش نمایش تصاویر در چیدمان نزدیک به فروشگاه، با اینترنت همراه اول و بدون VPN.</p><div id="overall" class="status">در حال بارگذاری تصاویر…</div></div><img id="hero" alt="تصویر اصلی طلای سرخ"><div id="hero-status" class="status">در انتظار دریافت…</div></section>
 <h2>محصولات منتخب</h2>
 <div class="products">
@@ -33,5 +33,5 @@ footer{text-align:center;color:#777;font-size:12px;padding:25px}
 </div></main><footer>صفحه تست مستقل — هیچ تغییری در سایت اصلی ایجاد نمی‌کند.</footer>
 <script>
 const names=["hero","gift","essential","pouch"];const start=performance.now();let done=0;
-for(const name of names){const t=performance.now();fetch("./"+name+".b64.txt",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.text()}).then(b64=>new Promise((resolve,reject)=>{const img=document.getElementById(name);img.onload=resolve;img.onerror=()=>reject(Error("image decode failed"));img.src="data:image/webp;base64,"+b64.trim()})).then(()=>{document.getElementById(name+"-status").textContent="Loaded in "+((performance.now()-t)/1000).toFixed(2)+" s"}).catch(e=>{document.getElementById(name+"-status").textContent="Error: "+e.message}).finally(()=>{done++;if(done===names.length)document.getElementById("overall").textContent="All image requests completed in "+((performance.now()-start)/1000).toFixed(2)+" s"});}
+for(const name of names){const t=performance.now();const img=document.getElementById(name);img.onload=()=>{document.getElementById(name+"-status").textContent="Loaded in "+((performance.now()-t)/1000).toFixed(2)+" s";done++;if(done===names.length)document.getElementById("overall").textContent="All direct WebP images loaded in "+((performance.now()-start)/1000).toFixed(2)+" s"};img.onerror=()=>{document.getElementById(name+"-status").textContent="Image load failed";done++;if(done===names.length)document.getElementById("overall").textContent="Finished with one or more errors"};img.src="./"+name+".webp";}
 </script></body></html>
